@@ -117,23 +117,23 @@ In my case, I will use as a reference a ticket managing system and create a Clou
 }
 ```
 
-Create a CloudEvent message and share it as a comment in the comments section below.
+👉 Create a CloudEvent message manually and validate it on this service - TBA.
 
 ---
 
-As we learned in the previous exercise, CloudEvents is a specification for describing event data in common formats. The goal is to provide interoperability across services, platforms and systems.
+To summarise, CloudEvents is a specification for describing event data in common formats. The goal is to provide interoperability across services, platforms and systems.
 
-## CloudEvent format
+## CloudEvent transport format
 
 Event Formats specify how to serialize a CloudEvent with certain encoding formats. Depending on our requirements it is possible that we might need to use a specific format to encode our CloudEvent message. We might need to send the data in something different than the JSON format, e.g. [AVRO](https://github.com/cloudevents/spec/blob/main/cloudevents/formats/avro-format.md), [Protobuf](https://github.com/cloudevents/spec/blob/main/cloudevents/formats/protobuf-format.md). Check out the specification document if you want to learn more about these [different formats](https://github.com/cloudevents/spec/blob/main/cloudevents/formats/).
 
 > For simplicity purposes we will stick to the [JSON Event format](https://github.com/cloudevents/spec/blob/main/cloudevents/formats/json-format.md) as it is the most common and easiest to interact with.
 
-Now that we are familiar with what a CloudEvent is, what a CloudEvent message looks like, the different Event Formats available, lets see how we can create one programmatically.
+Now that we are familiar with what a CloudEvent is, what a CloudEvent message looks like, and the different Event transport formats available, let's see how we can create one programmatically.
 
 ## CloudEvents SDK
 
-There are language-specific SDKs that can be used to create a message that complies with the CloudEvents standard. Below a list of the different languages that an SDK is available for:
+There are language-specific SDKs that can be used to create a message that complies with the CloudEvents standard. Below is a list of the different languages that an SDK is available for:
 
 - [C#](https://github.com/cloudevents/sdk-csharp)
 - [Go](https://github.com/cloudevents/sdk-go)
@@ -176,16 +176,8 @@ headers, body = to_binary(event)
 print(body)
 ```
 
-
-For this week's challenge. Pick you favourite language from the list above and create the message that you shared as part of week's 1 challenge. 
-
-> There is no SDK available for your favourite language? Not a problem, you can create the message structure manually. Just share the code used to generate a message and a screenshot of the program's output.
-
-To complete this week's challenge, share the code you used to create the CloudEvent message and a screenshot of your program's output.
-
-In a future exercise, we will use the XYZ SDK in SAP Business Application Studio to create a message that follows the CloudEvent specification and send it to SAP Integration Suite, Advanced Event Mesh.
-
-Now that you are familiar with the CloudEvents specification, we are ready to start exploring the events capabilities of SAP Integration Suite, Advanced Event Mesh and start sending some events.
+## Summary
+TBA
 
 ## Further Study
 
